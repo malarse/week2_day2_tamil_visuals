@@ -1,0 +1,59 @@
+
+{
+  "SCALE": {
+    "subject": {
+      "main_subject": "Tamil people living during the Chola dynasty around 1025 CE",
+      "details": [
+        "Tamil flower vendors arranging jasmine and lotus flowers",
+        "Women wearing traditional cotton sarees",
+        "Men wearing traditional veshti",
+        "Artisans creating traditional handicrafts"
+      ]
+    },
+    "composition": {
+      "shot": "Wide establishing shot",
+      "lens": "35mm",
+      "angle": "Eye-level",
+      "framing": "Temple architecture in the background and people in the foreground"
+    },
+    "action": {
+      "main_action": "Flower vendors arranging fresh flowers",
+      "background_action": "People walking naturally around the temple courtyard"
+    },
+    "location": {
+      "place": "Thanjavur, Tamil Nadu, near Brihadisvara Temple",
+      "era": "Chola dynasty, approximately 1025 CE",
+      "time_of_day": "Early morning"
+    },
+    "esthetic": {
+      "lighting": "Soft natural morning sunlight",
+      "palette": [
+        "Earthy brown",
+        "Terracotta",
+        "Stone grey",
+        "Muted yellow"
+      ],
+      "style": "Photorealistic historical cinematic reconstruction",
+      "cultural_authenticity": "Historically inspired Chola architecture, traditional Tamil clothing and everyday lifestyle"
+    }
+  },
+
+  
+"motion": {
+  "subject_motion": "Tamil flower vendors gently arranging jasmine garlands, people walking naturally in the temple courtyard, palm leaves moving softly in the breeze",
+  "camera_move": "Slow cinematic forward dolly movement",
+  "duration_seconds": 5
+},
+
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Modern buildings",
+    "Electric lights",
+    "Plastic objects",
+    "Modern vehicles",
+    "Synthetic clothing",
+    "Fantasy architecture",
+    "Unrealistic temple structures",
+    "Tourist postcard composition"
+  ]
+}
